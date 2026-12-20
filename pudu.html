@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PUDU Roboterübersicht · Schuler Robotik</title>
+<link rel="preload" href="fonts/intertight-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
+<script src="js/pudu.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5M19 5l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></symbol>
+  <symbol id="i-serve" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6M10 6h4"/></symbol>
+  <symbol id="i-clean" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.5 17.5a2.1 2.1 0 0 0 3 3l5.8-5.8a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="logo" viewBox="0 0 32 32"><path d="M4 4h18l6 6H10z" fill="#e50b45"/><path d="M28 28H10l-6-6h18z" fill="#e50b45"/><path d="M4 10l6 6-6 6z" fill="#e50b45" opacity=".55"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html#top"><svg><use href="#logo"/></svg>SCHULER <small>Robotik</small></a>
+    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false"><span></span></button>
+    <ul>
+      <li><a href="index.html#service">Service</a></li>
+      <li><a href="index.html#reinigung">Reinigung</a></li>
+      <li><a href="index.html#hauswart">Hauswart</a></li>
+      <li><a href="pudu.html" aria-current="page">PUDU-Roboter</a></li>
+      <li><a href="index.html#rechner">Ausfall-Rechner</a></li>
+      <li><a href="index.html#warum">Warum Schuler</a></li>
+    </ul>
+    <a class="btn btn-red btn-sm nav-cta" href="index.html#kontakt">Vorführung anfragen</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="pudu-hero">
+  <div class="wrap">
+    <span class="eyebrow rv">Separate Übersicht</span>
+    <h1 class="rv" data-d="80">Alle aktuellen <em>PUDU-Roboter</em> auf einen Blick.</h1>
+    <p class="lead rv" data-d="160">Namen, typische Nutzung, belegte Eckdaten, offizielle Produktbilder und Videos vom PUDU-YouTube-Kanal. Beratung und Vorführung über Schuler in Tirol.</p>
+    <div class="ctas rv" data-d="240">
+      <a class="btn btn-red" href="index.html#kontakt">Vorführung anfragen</a>
+      <a class="btn btn-ghost" href="index.html">Zur Schuler-Homepage <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="filter-row" role="group" aria-label="Kategorie"><button type="button" class="chip is-on" data-filter-cat="all">Alle <span class="chip-count">27</span></button><button type="button" class="chip" data-filter-cat="delivery">Lieferung und Service <span class="chip-count">5</span></button><button type="button" class="chip" data-filter-cat="cleaning">Reinigung <span class="chip-count">10</span></button><button type="button" class="chip" data-filter-cat="industrial">Industrie und Transport <span class="chip-count">5</span></button><button type="button" class="chip" data-filter-cat="embodied">Embodied AI <span class="chip-count">4</span></button><button type="button" class="chip" data-filter-cat="mower">Rasenpflege <span class="chip-count">3</span></button></div>
+    <div class="filter-row" role="group" aria-label="Einsatzbereich"><button type="button" class="chip is-on" data-filter-use="all">Alle Einsatzbereiche</button><button type="button" class="chip" data-filter-use="Gastronomie">Gastronomie <span class="chip-count">6</span></button><button type="button" class="chip" data-filter-use="Hotel">Hotel <span class="chip-count">6</span></button><button type="button" class="chip" data-filter-use="Einzelhandel">Einzelhandel <span class="chip-count">4</span></button><button type="button" class="chip" data-filter-use="Gesundheit">Gesundheit <span class="chip-count">2</span></button><button type="button" class="chip" data-filter-use="Sanitär">Sanitär <span class="chip-count">1</span></button><button type="button" class="chip" data-filter-use="Gebäude">Gebäude <span class="chip-count">14</span></button><button type="button" class="chip" data-filter-use="Industrie">Industrie <span class="chip-count">11</span></button><button type="button" class="chip" data-filter-use="Lager">Lager <span class="chip-count">5</span></button><button type="button" class="chip" data-filter-use="Außen">Außen <span class="chip-count">3</span></button><button type="button" class="chip" data-filter-use="Grünflächen">Grünflächen <span class="chip-count">3</span></button></div>
+  </div>
+</div>
+
+<section class="catalog">
+  <div class="wrap">
+    <p class="src" style="text-align:center;margin:0 0 22px">Aktuell <b id="shown-count">27</b> von 27 Robotern. Stand der PUDU-Produktliste: 27.11.2026.</p>
+    <div class="pcards">
+<article class="pcard rv" id="bellabot-pro" data-cat="delivery" data-uses="Gastronomie Einzelhandel Hotel">
+  <div class="ph"><img src="img/pudu/bellabot-pro.webp" alt="BellaBot Pro, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Lieferung und Service</span>
+    <h2>BellaBot Pro</h2>
+    <p class="tagline">Premium-Liefer- und Werberoboter</p>
+    <p class="usage">Servier- und Werberoboter im Katzen-Design. Laut PUDU liefert er Speisen, begrüßt Gäste und zeigt Inhalte auf einem 18,5-Zoll-Display. Vorgesehen für Gastronomie und Einzelhandel.</p>
+    <div class="uses"><span>Gastronomie</span><span>Einzelhandel</span><span>Hotel</span></div>
+    <div class="stats"><div><b>40 kg</b>Traglast, 10 kg je Tablett</div><div><b>11 h</b>Laufzeit ohne Last</div><div><b>65 cm</b>min. Durchfahrt</div></div>
+    <div class="price-box"><div class="price-net"><b>15.500,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">18.600,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/bellabotpro" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=C6mDHR-e8mw" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/C6mDHR-e8mw.webp" alt="" width="88" height="50"><span class="yt-meta">BellaBot Pro, Premium Delivery &amp; Advertising Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=BiJtudsRqkw" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/BiJtudsRqkw.webp" alt="" width="88" height="50"><span class="yt-meta">BellaBot Pro: Your Intelligent Engine for Retail Marketing<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="bellabot" data-cat="delivery" data-uses="Gastronomie Einzelhandel">
+  <div class="ph"><img src="img/pudu/bellabot.webp" alt="BellaBot, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Lieferung und Service</span>
+    <h2>BellaBot</h2>
+    <p class="tagline">Premium-Lieferroboter</p>
+    <p class="usage">Der ursprüngliche Servierroboter im Katzen-Design. Laut PUDU mit multimodaler Interaktion, Tablett-Sensoren und Dual-SLAM-Navigation. Vorgesehen für Restaurants und Einzelhandel.</p>
+    <div class="uses"><span>Gastronomie</span><span>Einzelhandel</span></div>
+    <div class="stats"><div><b>40 kg</b>Traglast, 10 kg je Tablett</div><div><b>13 h</b>Laufzeit ohne Last</div><div><b>56,5 × 53,7 × 129 cm</b>Abmessungen</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/en/products/bellabot" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite (Englisch)</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=axh8yLHPDWg" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/axh8yLHPDWg.webp" alt="" width="88" height="50"><span class="yt-meta">Meet PUDU&#x27;S Robot Crew EP.04 | BellaBot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=V_xQ6pc8P8k" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/V_xQ6pc8P8k.webp" alt="" width="88" height="50"><span class="yt-meta">More Time for Guests: How BellaBot Supports Hospitality at Van der Valk<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="kettybot-pro" data-cat="delivery" data-uses="Gastronomie Einzelhandel">
+  <div class="ph"><img src="img/pudu/kettybot-pro.webp" alt="KettyBot Pro, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Lieferung und Service</span>
+    <h2>KettyBot Pro</h2>
+    <p class="tagline">Flexibler Multitasker</p>
+    <p class="usage">Kompakter Liefer- und Empfangsroboter mit Werbedisplay. Laut PUDU bringt er Speisen, begrüßt und führt Gäste und zeigt Werbung. Schlanke Bauform für enge Gänge (Durchfahrt laut Hersteller ab 52 cm).</p>
+    <div class="uses"><span>Gastronomie</span><span>Einzelhandel</span></div>
+    <div class="stats"><div><b>10 kg</b>je Etage</div><div><b>9 h</b>Laufzeit ohne Last</div><div><b>18,5″</b>Werbedisplay</div></div>
+    <div class="price-box"><div class="price-net"><b>10.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">12.000,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/kettybot_pro" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=efhTQmE7xmQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/efhTQmE7xmQ.webp" alt="" width="88" height="50"><span class="yt-meta">KettyBot Pro: Intelligent Tray Detection and Voice Alerts<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=TdVCUkvYfG0" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/TdVCUkvYfG0.webp" alt="" width="88" height="50"><span class="yt-meta">KettyBot Pro: Sees Your Hand, Automatically Pauses<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="pudubot2" data-cat="delivery" data-uses="Gastronomie Hotel Gesundheit">
+  <div class="ph"><img src="img/pudu/pudubot2.webp" alt="PuduBot 2, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Lieferung und Service</span>
+    <h2>PuduBot 2</h2>
+    <p class="tagline">Universeller Lieferroboter</p>
+    <p class="usage">Geschlossener Allround-Lieferroboter. Laut PUDU für Lieferungen in Restaurants, Hotels, im Gesundheitswesen und in gewerblichen Innenräumen. Markerfreie Einrichtung, mehrere Tablett-Varianten.</p>
+    <div class="uses"><span>Gastronomie</span><span>Hotel</span><span>Gesundheit</span></div>
+    <div class="stats"><div><b>3–7</b>Tabletts (Standard 3, max. 7)</div><div><b>39 kg</b>Eigengewicht</div><div><b>58 × 53,5 × 129 cm</b>Abmessungen</div></div>
+    <div class="price-box"><div class="price-net"><b>9.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">10.800,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudubot2" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=45vUOogXXQc" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/45vUOogXXQc.webp" alt="" width="88" height="50"><span class="yt-meta">PuduBot 2, Universal Delivery Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=scixid9ZnZQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/scixid9ZnZQ.webp" alt="" width="88" height="50"><span class="yt-meta">PuduBot 2: Optimizing Item Delivery in Entertainment Venues<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="flashbot-max" data-cat="delivery" data-uses="Hotel Gebäude">
+  <div class="ph"><img src="img/pudu/flashbot-max.webp" alt="FlashBot Max, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Lieferung und Service</span>
+    <h2>FlashBot Max</h2>
+    <p class="tagline">Gebäudelieferexperte</p>
+    <p class="usage">Lieferroboter für Gebäude und Hotels. Laut PUDU fährt er über mehrere Stockwerke, steuert Aufzüge und eignet sich auch für halb offene Bereiche wie Gartenwege, Fitnesszonen oder den Poolbereich. Fächer sind modular, Zugang per Passwort, Telefonnummer oder NFC.</p>
+    <div class="uses"><span>Hotel</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>2–4</b>Fächer, modular</div><div><b>VSLAM+</b>auch halb-außen</div><div><b>Aufzug</b>Anbindung laut Hersteller</div></div>
+    <div class="price-box"><div class="price-net"><b>19.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">22.800,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/flashbot-new" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=qHWo_RAPe2A" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/qHWo_RAPe2A.webp" alt="" width="88" height="50"><span class="yt-meta">The New FlashBot: Redefining Building Delivery, Indoors and Out<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=wOKako9NWPU" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/wOKako9NWPU.webp" alt="" width="88" height="50"><span class="yt-meta">FlashBot Max: Streamlining Hotel Operations with Intelligent Room Delivery<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="cc1-pro" data-cat="cleaning" data-uses="Gebäude Hotel">
+  <div class="ph"><img src="img/pudu/cc1-pro.webp" alt="PUDU CC1 Pro, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU CC1 Pro</h2>
+    <p class="tagline">KI-gesteuerter autonomer Reinigungsroboter</p>
+    <p class="usage">Autonomer 4-in-1-Reinigungsroboter: kehren, schrubben, saugen und staubwischen. Laut PUDU erkennt er nasse Flecken per Kamera, reinigt gezielt nach und deckt große Innenflächen ab. Automatisches Laden sowie Wasser befüllen und entsorgen mit optionaler Station.</p>
+    <div class="uses"><span>Gebäude</span><span>Hotel</span></div>
+    <div class="stats"><div><b>4-in-1</b>Reinigung</div><div><b>1.500–3.000 m²/h</b>gezielte Fleckenreinigung</div><div><b>5.000–8.000 m²</b>Abdeckung je Einsatz</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/cc1-pro" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=Opu4vDmpAtc" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/Opu4vDmpAtc.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU CC1 Pro: AI-Powered Autonomous Cleaning Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=Ri0Tv564W5c" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/Ri0Tv564W5c.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU CC1 Pro + Self-Cleaning Docking Station = True Autonomous Cleaning<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="cc1-pro-disc" data-cat="cleaning" data-uses="Gebäude">
+  <div class="ph"><img src="img/pudu/cc1-pro-disc.webp" alt="PUDU CC1 Pro Disc, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU CC1 Pro Disc</h2>
+    <p class="tagline">Scheuersaugroboter mit Tellerbürsten und nativer KI</p>
+    <p class="usage">Mittlerer Scheuersaugroboter mit Doppel-Tellerbürsten. Laut PUDU 25 kg Anpressdruck, geeignet zum Scheuern und Polieren, mit KI-gestützter Fleckenreinigung und optionaler Docking-Station.</p>
+    <div class="uses"><span>Gebäude</span></div>
+    <div class="stats"><div><b>25 kg</b>Anpressdruck</div><div><b>700–1.000 m²/h</b>flächendeckendes Scheuern</div><div><b>15 L</b>Frisch- und Abwassertank je</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/cc1-pro-disc" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=I5ESf8nGz1Y" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/I5ESf8nGz1Y.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU CC1 Pro Disc: AI-Native Mid-Size Disc Scrubber-Dryer Robot<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="cc1" data-cat="cleaning" data-uses="Gebäude Hotel Gesundheit">
+  <div class="ph"><img src="img/pudu/cc1.webp" alt="PUDU CC1, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU CC1</h2>
+    <p class="tagline">Intelligenter gewerblicher Reinigungsroboter</p>
+    <p class="usage">4-in-1-Reinigungsroboter für den Alltag: kehren, wischen, schrubben und saugen. Laut PUDU für Innenflächen, auch über mehrere Stockwerke, mit optionaler Station. Weiterhin mit eigener Produktseite, in der aktuellen Hauptliste steht vor allem die Pro-Serie im Vordergrund.</p>
+    <div class="uses"><span>Gebäude</span><span>Hotel</span><span>Gesundheit</span></div>
+    <div class="stats"><div><b>4-in-1</b>Kehren, wischen, schrubben, saugen</div><div><b>700–1.000 m²/h</b>Reinigungsleistung</div><div><b>15 L</b>Frisch- und Abwassertank je</div></div>
+    <div class="price-box"><div class="price-net"><b>18.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">22.680,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/puduCC1" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=A3_IVfmUMGA" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/A3_IVfmUMGA.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU CC1, Commercial Cleaning Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=-RS0Vz00VOQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/-RS0Vz00VOQ.webp" alt="" width="88" height="50"><span class="yt-meta">Meet PUDU&#x27;s Robot Crew EP02 | PUDU CC1<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="et1" data-cat="cleaning" data-uses="Gebäude Gastronomie">
+  <div class="ph"><img src="img/pudu/et1.webp" alt="PUDU ET1, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU ET1</h2>
+    <p class="tagline">KI-nativer Kompakt-Scheuersaugroboter</p>
+    <p class="usage">Kompakter 4-in-1-Scheuersaugroboter für engere Innenräume. Laut PUDU mit selbstreinigender Walze, optional heißem Wasser bis 85 °C, einer 8-in-1-Wartungsstation und einem 21,5-Zoll-Werbedisplay.</p>
+    <div class="uses"><span>Gebäude</span><span>Gastronomie</span></div>
+    <div class="stats"><div><b>300–720 m²/h</b>Reinigungsleistung</div><div><b>50 cm</b>min. Durchfahrtbreite</div><div><b>2,5–4 h</b>Betriebsdauer</div></div>
+    <div class="price-box"><div class="price-net"><b>12.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">14.400,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/et1" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=iTlQSzDBzL4" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/iTlQSzDBzL4.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU ET1: AI-Native Compact Scrubber-Dryer Robot<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="sh1" data-cat="cleaning" data-uses="Gastronomie Sanitär Einzelhandel">
+  <div class="ph"><img src="img/pudu/sh1.webp" alt="PUDU SH1, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU SH1</h2>
+    <p class="tagline">Intelligenter stehender Wischsauger</p>
+    <p class="usage">Kabelloser, handgeführter Scheuersauger (kein vollautonomes Fahrzeug). Laut PUDU für stark frequentierte, kleinere Innenflächen wie Restaurants und Sanitärbereiche, mit hohem Anpressdruck und starker Absaugung, damit der Boden schnell wieder begehbar ist.</p>
+    <div class="uses"><span>Gastronomie</span><span>Sanitär</span><span>Einzelhandel</span></div>
+    <div class="stats"><div><b>27 kg</b>Anpressdruck</div><div><b>20.000 Pa</b>Saugleistung</div><div><b>350 U/min</b>Bürstendrehzahl</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/sh" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=PFW0zRljibM" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/PFW0zRljibM.webp" alt="" width="88" height="50"><span class="yt-meta">Smart Dining Space Maintenance: A Local Steakhouse with PUDU SH1<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=UdvKmjU4W2g" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/UdvKmjU4W2g.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU SH1 Hotel Restroom<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="mt1" data-cat="cleaning" data-uses="Industrie Gebäude">
+  <div class="ph"><img src="img/pudu/mt1.webp" alt="PUDU MT1, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU MT1</h2>
+    <p class="tagline">KI-gestützter Kehrroboter</p>
+    <p class="usage">Autonomer Kehrroboter für große Hallen und Gewerbeflächen. Laut PUDU erkennt er Abfall per KI, kehrt feinen Staub ebenso wie groben Schmutz und ist für Bereiche bis 100.000 m² ausgelegt.</p>
+    <div class="uses"><span>Industrie</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>bis 100.000 m²</b>vorgesehene Flächen</div><div><b>KI</b>Abfall- und Fleckenerkennung</div><div><b>24/7</b>Dauerbetrieb laut Hersteller</div></div>
+    <div class="price-box"><div class="price-net"><b>17.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">21.480,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/mt1" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=RczLmqYRAXc" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/RczLmqYRAXc.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MT1, AI Powered Robotic Sweeper<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="mt1-max" data-cat="cleaning" data-uses="Außen Industrie Gebäude">
+  <div class="ph"><img src="img/pudu/mt1-max.webp" alt="PUDU MT1 Max, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU MT1 Max</h2>
+    <p class="tagline">KI-gesteuerter 3D-Perzeptions-Kehrroboter</p>
+    <p class="usage">Weiterentwicklung der MT1-Serie mit 3D-LiDAR. Laut PUDU für komplexe, auch halb offene und Außenbereiche, etwa Garagen. Kehrt von Zigarettenstummeln bis zu großen Flaschen, mit 35-Liter-Behälter und Kantenreinigung bis 0 cm.</p>
+    <div class="uses"><span>Außen</span><span>Industrie</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>2.200 m²/h</b>max. Flächenreinigung</div><div><b>35 L</b>Abfallbehälter</div><div><b>5–10 h</b>Betriebsdauer</div></div>
+    <div class="price-box"><div class="price-net"><b>23.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">27.600,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/mt1-max" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=hqyV0yMyEpg" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/hqyV0yMyEpg.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MT1 Max: Navigation in Low Light Scenarios<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=pSnU7ChHDFo" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/pSnU7ChHDFo.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MT1 Max: Navigation in Semi-outdoor Scenarios<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="mt1-vac" data-cat="cleaning" data-uses="Gebäude">
+  <div class="ph"><img src="img/pudu/mt1-vac.webp" alt="PUDU MT1 Vac, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU MT1 Vac</h2>
+    <p class="tagline">KI-gestützter Kehr- und Staubsaugerroboter</p>
+    <p class="usage">Trockener Kehr- und Saugroboter, optional mit Staubwischmodul. Laut PUDU für große Innenflächen, auch Teppich, mit breitem Saugmund und verlängerter Laufzeit. Einsatzbeispiel von PUDU: Reinigung in einem Konferenzzentrum.</p>
+    <div class="uses"><span>Gebäude</span></div>
+    <div class="stats"><div><b>max. 1.400 m²/h</b>Reinigungsleistung</div><div><b>75 kg</b>Gewicht</div><div><b>Kehr-, Saug- und Staubwischfunktion</b>Reinigung</div></div>
+    <div class="price-box"><div class="price-net"><b>17.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">21.480,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/mt1-vac" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=MEN5tiNOJqw" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/MEN5tiNOJqw.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MT1 Vac: AI-powered Robotic Sweeper and Vacuum<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=kMAKuq9-0xQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/kMAKuq9-0xQ.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MT1 Vac: Conference Center Cleaning<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="bg1-pro" data-cat="cleaning" data-uses="Industrie Gebäude Außen">
+  <div class="ph"><img src="img/pudu/bg1-pro.webp" alt="PUDU BG1 Pro, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU BG1 Pro</h2>
+    <p class="tagline">KI-nativer Großflächen-Scheuersaugroboter</p>
+    <p class="usage">Großer Scheuersaugroboter für weite Flächen. Laut PUDU kehrt und schrubbt er in einem Durchgang, erkennt die Umgebung per 3D-Sensorik und eignet sich unter anderem für Tiefgaragen und große Hallen. 3D-LiDAR plus 3D-VSLAM, Kantenscheuern, optionale unbemannte Station.</p>
+    <div class="uses"><span>Industrie</span><span>Gebäude</span><span>Außen</span></div>
+    <div class="stats"><div><b>max. 2.000 m²/h</b>flächendeckend</div><div><b>75 L / 60 L</b>Frisch- bzw. Abwassertank</div><div><b>min. 85 cm</b>Durchfahrt</div></div>
+    <div class="price-box"><div class="price-net"><b>29.500,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">35.400,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudu-bg1-series" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=O4bntYbvruo" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/O4bntYbvruo.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU BG1 Series: AI-native Large Scrubber-dryer Robots<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=LiW7370sifY" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/LiW7370sifY.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU BG1 Pro: Underground Garage Cleaning<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="bg1" data-cat="cleaning" data-uses="Industrie Gebäude">
+  <div class="ph"><img src="img/pudu/bg1.webp" alt="PUDU BG1, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Reinigung</span>
+    <h2>PUDU BG1</h2>
+    <p class="tagline">KI-nativer Großflächen-Scheuersaugroboter</p>
+    <p class="usage">Großflächen-Modell der BG1-Serie. Laut PUDU gleiche Tank- und Flächenleistung wie das Pro-Modell, Navigation über LiDAR plus 3D-VSLAM (ohne das 3D-LiDAR des Pro). Vorgesehen für große Innenflächen und industrielle Anwendungen.</p>
+    <div class="uses"><span>Industrie</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>max. 2.000 m²/h</b>flächendeckend</div><div><b>max. 1,0 m/s</b>Fahrgeschwindigkeit</div><div><b>min. 85 cm</b>Durchfahrt</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudu-bg1-series" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=O4bntYbvruo" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/O4bntYbvruo.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU BG1 Series: AI-native Large Scrubber-dryer Robots<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=s92RU9w1k0I" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/s92RU9w1k0I.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU BG1: Industrial Application<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="t150" data-cat="industrial" data-uses="Industrie Lager">
+  <div class="ph"><img src="img/pudu/t150.webp" alt="PUDU T150, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Industrie und Transport</span>
+    <h2>PUDU T150</h2>
+    <p class="tagline">Industrie-Lieferroboter für leichte Lasten</p>
+    <p class="usage">Autonomer Transportroboter für die Intralogistik. Laut PUDU 150 kg Nutzlast, VSLAM plus doppeltes LiDAR, rasche Inbetriebnahme und Konformität mit ISO 3691-4. Vorgesehen für Fertigung und Lager.</p>
+    <div class="uses"><span>Industrie</span><span>Lager</span></div>
+    <div class="stats"><div><b>150 kg</b>Traglast</div><div><b>ISO 3691-4</b>Sicherheitsnorm</div><div><b>81 kg</b>Eigengewicht</div></div>
+    <div class="price-box"><div class="price-net"><b>9.500,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">11.400,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/en/products/puduT150" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite (Englisch)</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=51ygkddV-YE" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/51ygkddV-YE.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU T150, Light-Payload Industrial Automation<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="t300" data-cat="industrial" data-uses="Industrie Lager">
+  <div class="ph"><img src="img/pudu/t300.webp" alt="PUDU T300, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Industrie und Transport</span>
+    <h2>PUDU T300</h2>
+    <p class="tagline">Industrielieferroboter</p>
+    <p class="usage">Autonomer Transportroboter für Material und Waren in Fertigung und Lager. Laut PUDU 300 kg Nutzlast, 60 cm Mindest-Durchfahrt, VSLAM-Navigation, optional Heben, Ziehen oder Förderband, Aufzuganbindung und ISO 3691-4.</p>
+    <div class="uses"><span>Industrie</span><span>Lager</span></div>
+    <div class="stats"><div><b>300 kg</b>Traglast</div><div><b>60 cm</b>min. Durchfahrt</div><div><b>ISO 3691-4</b>Sicherheitsnorm</div></div>
+    <div class="price-box"><div class="price-net"><b>19.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">22.800,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudut300" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=UpEVbS84ak8" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/UpEVbS84ak8.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU T300, Industrial Delivery Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=eHNKjrwE5CE" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/eHNKjrwE5CE.webp" alt="" width="88" height="50"><span class="yt-meta">Meet PUDU&#x27;s Robot Crew EP03 | PUDU T300<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="t600" data-cat="industrial" data-uses="Industrie Lager">
+  <div class="ph"><img src="img/pudu/t600.webp" alt="PUDU T600, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Industrie und Transport</span>
+    <h2>PUDU T600</h2>
+    <p class="tagline">Industrie-Lieferroboter für hohe Lasten</p>
+    <p class="usage">Schwerlast-AMR der T600-Serie in aufrechter Ausführung mit Display und Bügel. Laut PUDU 600 kg Nutzlast, 12 Stunden Laufzeit ohne Last, Unterstützung des VDA5050-Protokolls. Für Paletten- und Regaltransport in der Intralogistik.</p>
+    <div class="uses"><span>Industrie</span><span>Lager</span></div>
+    <div class="stats"><div><b>600 kg</b>Traglast</div><div><b>12 h</b>Laufzeit ohne Last</div><div><b>112 kg</b>Eigengewicht</div></div>
+    <div class="price-box"><div class="price-net"><b>23.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">27.600,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudut600" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=US2s9tVEMGk" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/US2s9tVEMGk.webp" alt="" width="88" height="50"><span class="yt-meta">Discover PUDU T600 Series: Standard &amp; Underride Versions<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=8MUqvy-QYbk" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/8MUqvy-QYbk.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU T600 Series: Heavy-Payload Industrial Delivery Robot<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="t600-underride" data-cat="industrial" data-uses="Industrie Lager">
+  <div class="ph"><img src="img/pudu/t600-underride.webp" alt="PUDU T600 Underride, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Industrie und Transport</span>
+    <h2>PUDU T600 Underride</h2>
+    <p class="tagline">Flexible industrielle Lieferplattform</p>
+    <p class="usage">Flache Unterfahr-Variante der T600-Serie. Laut PUDU nur 255 mm hoch, fährt unter Gestelle und Lastträger, ebenfalls 600 kg Nutzlast. Dieselbe Produktseite wie der aufrechte T600.</p>
+    <div class="uses"><span>Industrie</span><span>Lager</span></div>
+    <div class="stats"><div><b>600 kg</b>Traglast</div><div><b>255 mm</b>Höhe</div><div><b>94 kg</b>Eigengewicht</div></div>
+    <div class="price-box"><div class="price-net"><b>21.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">25.200,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudut600" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=US2s9tVEMGk" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/US2s9tVEMGk.webp" alt="" width="88" height="50"><span class="yt-meta">Discover PUDU T600 Series: Standard &amp; Underride Versions<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=8MUqvy-QYbk" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/8MUqvy-QYbk.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU T600 Series: Heavy-Payload Industrial Delivery Robot<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="mp2000" data-cat="industrial" data-uses="Industrie Lager">
+  <div class="ph"><img src="img/pudu/mp2000.webp" alt="PUDU MP2000, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Industrie und Transport</span>
+    <h2>PUDU MP2000</h2>
+    <p class="tagline">KI-nativer Roboter für Palettentransport</p>
+    <p class="usage">Autonomer Paletten-Staplerroboter. Laut PUDU 2.000 kg Traglast, erkennt Lastträger per KI, richtet die Gabeln aus und setzt sie in etwa 20 Sekunden ein. Vorgesehen für Fertigung, Lager und Logistik.</p>
+    <div class="uses"><span>Industrie</span><span>Lager</span></div>
+    <div class="stats"><div><b>2.000 kg</b>max. Traglast</div><div><b>20 s</b>Gabeleinfahrt laut Hersteller</div><div><b>1.585 × 910 × 1.870 mm</b>Abmessungen</div></div>
+    <div class="price-box"><div class="price-net"><b>30.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">36.000,00 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/mp2000" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=qx3Ss3n7idA" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/qx3Ss3n7idA.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU MP2000: AI-Native Pallet Handling Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=e5tmrFJ71OQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/e5tmrFJ71OQ.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU MP2000: Built at Scale. Delivered with Excellence<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="d5" data-cat="embodied" data-uses="Industrie Außen Gebäude">
+  <div class="ph"><img src="img/pudu/d5.webp" alt="PUDU D5 Series, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Embodied AI</span>
+    <h2>PUDU D5 Series</h2>
+    <p class="tagline">Industrie-tauglicher autonomer Vierbeinroboter</p>
+    <p class="usage">Vierbeinroboter für anspruchsvolles Gelände. Laut PUDU für Inspektion, Streife und Transport, allwettertauglich, überwindet Hindernisse bis 25 cm und Steigungen bis 30°, Nutzlast bis 30 kg. Offizielles Beispiel: autonome Streife in einem großen Geschäftskomplex.</p>
+    <div class="uses"><span>Industrie</span><span>Außen</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>bis 30 kg</b>Nutzlast</div><div><b>25 cm</b>Hindernishöhe</div><div><b>max. 5 m/s</b>Geschwindigkeit</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/d5" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=gH7DLaQlsuc" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/gH7DLaQlsuc.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU D5 Series: Industry-Grade Autonomous Quadruped Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=WFBUWkan-A4" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/WFBUWkan-A4.webp" alt="" width="88" height="50"><span class="yt-meta">Meet PUDU&#x27;s Robot Crew EP01 | PUDU D5<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="d7" data-cat="embodied" data-uses="Industrie Gebäude">
+  <div class="ph"><img src="img/pudu/d7.webp" alt="PUDU D7, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Embodied AI</span>
+    <h2>PUDU D7</h2>
+    <p class="tagline">Halbhumanoider intelligenter Roboter</p>
+    <p class="usage">Halbhumanoider Roboter mit fahrbarem Untergestell und zwei Armen. Laut PUDU für präzise Manipulation, Sprachinteraktion und Dauerbetrieb, mit Dual-Chip-Rechenplattform und 360-Grad-Fahrwerk.</p>
+    <div class="uses"><span>Industrie</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>175 cm</b>Höhe</div><div><b>20 kg</b>max. Traglast gesamt</div><div><b>80 cm</b>Reichweite je Arm</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/d7" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=lBAzShq8_a8" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/lBAzShq8_a8.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU D5 &amp; D7: Making Waves at IFA 2026<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=ihEtnQW4TS4" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/ihEtnQW4TS4.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU D7: WRC&#x27;s New Photographer<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="d9" data-cat="embodied" data-uses="Gebäude">
+  <div class="ph"><img src="img/pudu/d9.webp" alt="PUDU D9, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Embodied AI</span>
+    <h2>PUDU D9</h2>
+    <p class="tagline">Zweibeiniger humanoider Roboter in voller Größe</p>
+    <p class="usage">Erster vollgroßer zweibeiniger Humanoid von Pudu Robotics (Pudu X-Lab). Laut PUDU 170 cm groß, 65 kg schwer, 42 Freiheitsgrade, zwei 7-Achsen-Arme mit zusammen über 20 kg Traglast, Schrittgeschwindigkeit bis 2 m/s.</p>
+    <div class="uses"><span>Gebäude</span></div>
+    <div class="stats"><div><b>170 cm</b>Größe</div><div><b>42</b>Freiheitsgrade</div><div><b>über 20 kg</b>Traglast der beiden Arme</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/d9" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=N6EmNPFwL4k" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/N6EmNPFwL4k.webp" alt="" width="88" height="50"><span class="yt-meta">Welcome to PUDU! Explore with our Humanoid Robot PUDU D9<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="flashbot-arm" data-cat="embodied" data-uses="Hotel Gebäude">
+  <div class="ph"><img src="img/pudu/flashbot-arm.webp" alt="FlashBot Arm, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Embodied AI</span>
+    <h2>FlashBot Arm</h2>
+    <p class="tagline">Semi-humanoider Serviceroboter, verkörperte KI</p>
+    <p class="usage">Serviceroboter mit Lieferfunktion und zwei Armen. Laut PUDU greift und hantiert er Gegenstände, bedient Aufzüge selbstständig und eignet sich für Hotels und den gebäudeinternen Service. Nutzlast 15 kg.</p>
+    <div class="uses"><span>Hotel</span><span>Gebäude</span></div>
+    <div class="stats"><div><b>15 kg</b>Nutzlast</div><div><b>Aufzug</b>autonome Bedienung</div><div><b>zwei Arme</b>plus geschickte Hände</div></div>
+    <div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/flashbot-arm" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=WvhUxlcuZAI" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/WvhUxlcuZAI.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing FlashBot Arm: Semi-Humanoid Embodied AI Service Robot<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=yq1FX4joqxQ" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/yq1FX4joqxQ.webp" alt="" width="88" height="50"><span class="yt-meta">FlashBot Arm: Autonomous Elevator Operation<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="gt3" data-cat="mower" data-uses="Grünflächen">
+  <div class="ph"><img src="img/pudu/gt3.webp" alt="PUDU GT3, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Rasenpflege</span>
+    <h2>PUDU GT3</h2>
+    <p class="tagline">Kompakter gewerblicher Mähroboter</p>
+    <p class="usage">Kompakter gewerblicher Mäher. Laut PUDU mäht und kehrt er in einem Durchgang, erkennt Grenzen selbst, entleert automatisch und wechselt selbstständig zwischen Flächen. Für professionelle Grünpflege auf gewerblichen Anlagen.</p>
+    <div class="uses"><span>Grünflächen</span></div>
+    <div class="stats"><div><b>91 cm</b>Schnittbreite</div><div><b>450 kg</b>Gewicht mit Akkus</div><div><b>26–114 mm</b>Schnitthöhe</div></div>
+    <div class="price-box"><div class="price-net"><b>27.999,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">33.598,80 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudu-gt3" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=Hxqj0e0fH0s" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/Hxqj0e0fH0s.webp" alt="" width="88" height="50"><span class="yt-meta">Full view of PUDU GT3: Commercial Compact Robotic Mower<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=qom-3RPdrEE" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/qom-3RPdrEE.webp" alt="" width="88" height="50"><span class="yt-meta">First Look: PUDU GT3, the Compact Commercial Robotic Mower<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="gt5" data-cat="mower" data-uses="Grünflächen">
+  <div class="ph"><img src="img/pudu/gt5.webp" alt="PUDU GT5, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Rasenpflege</span>
+    <h2>PUDU GT5</h2>
+    <p class="tagline">Gewerblicher Roboter-Mäher</p>
+    <p class="usage">Größerer gewerblicher Mähroboter der GT-Serie. Laut PUDU mit automatischer Entleerung, längerer Laufzeit, 360-Grad-Umfelderfassung und selbstständigem Wechsel zwischen Mähzonen.</p>
+    <div class="uses"><span>Grünflächen</span></div>
+    <div class="stats"><div><b>1,52 m</b>Schnittbreite</div><div><b>850 kg</b>Gewicht mit Akkus</div><div><b>26–152 mm</b>Schnitthöhe</div></div>
+    <div class="price-box"><div class="price-net"><b>39.999,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">47.998,80 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudu-gt5" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=J4HHBd4Yz9I" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/J4HHBd4Yz9I.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU GT5: Commercial Robotic Mower<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=ElYO5IKbhqw" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/ElYO5IKbhqw.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU GT5: Commercial Robotic Mower<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+<article class="pcard rv" id="gt7" data-cat="mower" data-uses="Grünflächen">
+  <div class="ph"><img src="img/pudu/gt7.webp" alt="PUDU GT7, Produktbild von PUDU Robotics"></div>
+  <div class="bd">
+    <span class="mk">Rasenpflege</span>
+    <h2>PUDU GT7</h2>
+    <p class="tagline">Präzisions-Roboter-Spindelmäher</p>
+    <p class="usage">Spindelmäher für präzise Schnitte. Laut PUDU für große Rasenflächen, Golfplätze und Sportanlagen, mit Mustersteuerung, Allradantrieb und konturfolgenden Mähwerken. Angegebene Mähleistung: 8.000 m²/h.</p>
+    <div class="uses"><span>Grünflächen</span></div>
+    <div class="stats"><div><b>1,60 m</b>Schnittbreite</div><div><b>8.000 m²/h</b>Mähleistung</div><div><b>900 kg</b>Gewicht mit Akkus</div></div>
+    <div class="price-box"><div class="price-net"><b>59.999,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">71.998,80 € inkl. 20 % MwSt (Privatkunden)</div></div>
+    <div class="pcard-links"><a class="plink" href="https://www.pudurobotics.com/de/products/pudu-gt7" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>Zur PUDU-Produktseite</a></div>
+    <div class="yt-row"><a class="yt-link" href="https://www.youtube.com/watch?v=05P3N0ugBb8" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/05P3N0ugBb8.webp" alt="" width="88" height="50"><span class="yt-meta">Introducing PUDU GT7: Precision-Cut Robotic Reel Mower<small>YouTube, Kanal Pudu Robotics</small></span></a><a class="yt-link" href="https://www.youtube.com/watch?v=WriHOwGJLHY" target="_blank" rel="noopener noreferrer"><img src="img/pudu/yt/WriHOwGJLHY.webp" alt="" width="88" height="50"><span class="yt-meta">PUDU GT7: Precision-Cut Robotic Reel Mower<small>YouTube, Kanal Pudu Robotics</small></span></a></div>
+  </div>
+</article>
+    </div>
+    <p class="empty-filter" id="empty-filter">Keine Roboter für diese Kombination. Bitte Filter zurücksetzen.</p>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Welcher Roboter passt zu Ihrem Betrieb?</h2>
+        <p>Wir zeigen Ihnen das passende Modell direkt bei Ihnen vor Ort. Unverbindlich.</p>
+        <a class="btn btn-white" href="index.html#kontakt">Vorführung anfragen <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cinfo">
+        <dl>
+          <dt>Standort</dt><dd>Schuler GesmbH, Gießenweg 1, 6176 Völs</dd>
+          <dt>Ansprechpartner</dt><dd>Thomas Unger, Leitung Robotik</dd>
+          <dt>Telefon</dt><dd><a href="tel:+4351222550">+43 512 22 550</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:voels@schuler.co.at">voels@schuler.co.at</a></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap src-box">
+  <p><b>Bilder und Produktinformationen:</b> PUDU Robotics (<a href="https://www.pudurobotics.com/de/products" target="_blank" rel="noopener noreferrer">pudurobotics.com</a>). Technische Werte sind Herstellerangaben, ohne Gewähr, Stand Abruf 27.11.2026. Videos führen zum offiziellen YouTube-Kanal Pudu Robotics, sie werden nicht automatisch eingebettet.</p>
+  <p>In der aktuellen PUDU-Produktliste nicht mehr geführt und hier weggelassen: ältere Modelle wie HolaBot, SwiftBot und der erste KettyBot, obwohl einzelne alte Adressen noch antworten. Der Verbraucher-Rasenmäher TOMO S wurde im November 2026 angekündigt, hatte zum Abruf aber noch keine produktfähige Seite.</p>
+  <p><b>Preisangaben:</b> Unverbindliche Kauf-Richtpreise (Stand 20.12.2026) exkl. MwSt., für Privatkunden zusätzlich inkl. 20 % MwSt. ausgewiesen. Bei Modellen ohne eindeutigen Einzelpreis oder mehreren Preisvarianten gilt „Preis auf Anfrage“.</p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Schuler GesmbH · Völs, Tirol · <a href="index.html#impressum">Impressum</a> · <a href="index.html#datenschutz">Datenschutz</a></span>
+    <span>Technische Werte laut Herstellerangaben, Richtpreise (Kaufpreise) Stand 20.12.2026, ohne Gewähr.</span>
+    <span>Bilder und Produktinformationen: PUDU Robotics (pudurobotics.com)</span>
+  </div>
+</footer>
+</body>
+</html>

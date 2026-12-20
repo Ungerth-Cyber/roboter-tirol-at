@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Schuler Robotik · Roboter, die Ihr Team entlasten</title>
+<link rel="preload" href="fonts/intertight-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
+<script src="js/calc.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-serve" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6M10 6h4"/></symbol>
+  <symbol id="i-clean" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3.5 17.5a2.1 2.1 0 0 0 3 3l5.8-5.8a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 11v6"/></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8"/><path d="M17 8l4 4-4 4M10 12h11"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 20a7 7 0 0 1 10-6.3"/><circle cx="17.5" cy="16.5" r="3"/><path d="M19.7 18.7L22 21"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 11v2"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 6.5h7M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5M19 5l-9 9"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></symbol>
+  <symbol id="logo" viewBox="0 0 32 32"><path d="M4 4h18l6 6H10z" fill="#e50b45"/><path d="M28 28H10l-6-6h18z" fill="#e50b45"/><path d="M4 10l6 6-6 6z" fill="#e50b45" opacity=".55"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg><use href="#logo"/></svg>SCHULER <small>Robotik</small></a>
+    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false"><span></span></button>
+    <ul>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#reinigung">Reinigung</a></li>
+      <li><a href="#hauswart">Hauswart</a></li>
+      <li><a href="pudu.html">PUDU-Roboter</a></li>
+      <li><a href="#rechner">Ausfall-Rechner</a></li>
+      <li><a href="#warum">Warum Schuler</a></li>
+    </ul>
+    <a class="btn btn-red btn-sm nav-cta" href="#kontakt">Vorführung anfragen</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <a class="teaser rv" href="#rechner"><b>Neu</b>Was kostet Sie ein Personalausfall? Jetzt durchrechnen <svg><use href="#i-arrow"/></svg></a>
+    <a class="teaser rv" href="pudu.html" style="margin-top:10px"><b>PUDU</b>Alle aktuellen PUDU-Roboter mit Bildern und Videos <svg><use href="#i-arrow"/></svg></a><br>
+    <span class="eyebrow rv">Serviceroboter aus Tirol</span>
+    <h1 class="rv" data-d="80">Roboter, die Ihr Team <em>entlasten.</em></h1>
+    <p class="lead rv" data-d="160">Ihre Mitarbeiter machen die Arbeit, für die es Menschen braucht. Die Routine übernimmt der Roboter. Beraten, geliefert und betreut von Schuler.</p>
+    <div class="ctas rv" data-d="240">
+      <a class="btn btn-red" href="#kontakt">Vorführung anfragen</a>
+      <a class="btn btn-ghost" href="pudu.html">PUDU-Roboter im Überblick <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="pills rv" data-d="320">
+      <a class="pill" href="#service"><i style="background:var(--red)"><svg><use href="#i-serve"/></svg></i>Servicekräfte entlasten</a>
+      <a class="pill" href="#reinigung"><i style="background:var(--teal)"><svg><use href="#i-clean"/></svg></i>Reinigungspersonal entlasten</a>
+      <a class="pill" href="#hauswart"><i style="background:var(--blue)"><svg><use href="#i-tool"/></svg></i>Hauswart unterstützen</a>
+    </div>
+    <div class="stage rv" data-d="400">
+      <img class="side" src="img/bellabot-pro.webp" alt="PUDU BellaBot Pro Servierroboter">
+      <img class="mid" src="img/cc1-pro.webp" alt="PUDU CC1 Pro Reinigungsroboter">
+      <img class="side" src="img/t300.webp" alt="PUDU T300 Transportroboter">
+    </div>
+  </div>
+</section>
+
+
+<!-- MARKETING: WAS WENN PERSONAL FEHLT -->
+<section class="alarm" id="engpass">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Hand aufs Herz</span>
+      <h2>Was passiert, wenn morgen <br>zwei Mitarbeiter fehlen?</h2>
+      <p>Im Service, in der Reinigung, im Haus: Jede Lücke landet bei denen, die noch da sind.</p>
+    </div>
+    <div class="scen">
+      <div class="sc rv"><div class="ic"><svg><use href="#i-thermo"/></svg></div><h3>Krankenstand in der Hochsaison</h3><p>Das Haus ist voll, zwei Kollegen liegen krank im Bett. Wer serviert, wer putzt?</p></div>
+      <div class="sc rv" data-d="80"><div class="ic"><svg><use href="#i-door"/></svg></div><h3>Eine gute Kraft kündigt</h3><p>Bis Ersatz gefunden und eingeschult ist, vergehen oft Wochen. Die Arbeit wartet nicht.</p></div>
+      <div class="sc rv" data-d="160"><div class="ic"><svg><use href="#i-search"/></svg></div><h3>Keine Bewerber</h3><p>Die Stelle ist ausgeschrieben, aber niemand meldet sich. Die Tabletts sind trotzdem voll.</p></div>
+      <div class="sc rv" data-d="240"><div class="ic"><svg><use href="#i-battery"/></svg></div><h3>Überstunden und Erschöpfung</h3><p>Wer ständig einspringt, ist irgendwann selbst am Limit. Oder bald nicht mehr da.</p></div>
+    </div>
+    <div class="answer rv">
+      <div>
+        <span class="eyebrow">Die Antwort</span>
+        <h3>Ein Roboter meldet sich nicht krank.</h3>
+        <p class="sub">Er ersetzt Ihr Team nicht. Er sorgt dafür, dass es nicht ausbrennt, wenn es eng wird.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="#kontakt">Jetzt handeln, bevor der Engpass kommt</a>
+          <a class="btn btn-ghost" href="#rechner">Ausfall durchrechnen <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <ul class="alist">
+        <li><span class="t"><svg><use href="#i-check"/></svg></span><div><b>Kein Krankenstand, kein Urlaub, keine Kündigung</b><span>Der Roboter ist da, auch wenn der Dienstplan Lücken hat.</span></div></li>
+        <li><span class="t"><svg><use href="#i-check"/></svg></span><div><b>Übernimmt die Routine</b><span>Tragen, Wischen, Transportieren. Tag für Tag gleich zuverlässig.</span></div></li>
+        <li><span class="t"><svg><use href="#i-check"/></svg></span><div><b>Ihr Team bleibt</b><span>Weniger Überlastung, mehr Zeit für Gäste. Das hält gute Leute im Betrieb.</span></div></li>
+      </ul>
+    </div>
+    <div class="facts">
+      <div class="fact rv"><div class="big">62,5 %</div><p>der Betriebe in Gastronomie und Hotellerie spüren den Fachkräftemangel „sehr stark“ oder „eher stark“.<small>Quelle: ibw Fachkräfteradar 2026, Befragung April 2026</small></p></div>
+      <div class="fact rv" data-d="100"><div class="big">14,7</div><p>Kalendertage waren Beschäftigte in Österreich 2025 im Schnitt im Krankenstand.<small>Quelle: WIFO Fehlzeitenreport 2026</small></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECHNER -->
+<section class="calc" id="rechner">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Personal-Ausfall-Rechner</span>
+      <h2>Was kostet Sie ein Ausfall?</h2>
+      <p>Schieben Sie die Regler auf Ihre Werte. Die Rechnung läuft nur in Ihrem Browser.</p>
+    </div>
+    <div class="cgrid">
+      <div class="cin rv">
+        <div class="seg" role="group" aria-label="Bereich">
+          <button type="button" class="on" data-a="service" aria-pressed="true">Service</button>
+          <button type="button" data-a="reinigung" aria-pressed="false">Reinigung</button>
+          <button type="button" data-a="haus" aria-pressed="false">Haus &amp; Lager</button>
+        </div>
+        <div class="field"><div class="top"><label for="c-ma">Mitarbeiter im Bereich <span class="tag">Beispielwert</span></label><span class="val" id="v-ma">6</span></div><input type="range" id="c-ma" min="1" max="50" step="1" value="6"></div>
+        <div class="field"><div class="top"><label for="c-tage">Ausfalltage pro Mitarbeiter und Jahr <span class="tag">Beispielwert</span></label><span class="val" id="v-tage">10 Tage</span></div><input type="range" id="c-tage" min="0" max="60" step="1" value="10"><div class="hint">Krankenstand, unbesetzte Stellen, Einschulungszeit. Zum Vergleich: Ø 14,7 Kalendertage Krankenstand in Österreich 2025 (WIFO).</div></div>
+        <div class="field"><div class="top"><label for="c-std">Arbeitsstunden pro Tag <span class="tag">Beispielwert</span></label><span class="val" id="v-std">8 h</span></div><input type="range" id="c-std" min="1" max="12" step="0.5" value="8"></div>
+        <div class="field"><div class="top"><label for="c-satz">Ihr Stundensatz inkl. Nebenkosten <span class="tag">Beispielwert</span></label><span class="val" id="v-satz">30 €</span></div><input type="range" id="c-satz" min="10" max="80" step="1" value="30"></div>
+        <div class="field" style="margin-bottom:0"><div class="top"><label for="c-zu">Aufschlag für Überstunden oder Ersatz <span class="tag">Beispielwert</span></label><span class="val" id="v-zu">50 %</span></div><input type="range" id="c-zu" min="0" max="100" step="5" value="50"><div class="hint">Zum Beispiel Überstundenzuschlag, Leihpersonal oder Aushilfen.</div></div>
+        <div class="priv"><svg><use href="#i-shield"/></svg>Wird nur lokal in Ihrem Browser berechnet. Keine Daten werden gesendet.</div>
+      </div>
+      <div class="cout rv" data-d="100" aria-live="polite">
+        <span class="lbl">Fehlende Arbeitszeit pro Jahr</span>
+        <div class="hero-num" id="r-std">0</div>
+        <div class="eq" id="r-eq"></div>
+        <div class="rows">
+          <div><span>Ausfalltage gesamt</span><b id="r-tage">0</b></div>
+          <div><span>Entspricht Vollzeit-Wochen (40 h)</span><b id="r-wochen">0</b></div>
+          <div><span>Wert dieser Arbeitszeit</span><b id="r-basis">0 €</b></div>
+          <div><span>Mehrkosten durch Aufschlag</span><b id="r-mehr">0 €</b></div>
+          <div class="hl"><span>Kosten, wenn Sie die Lücke mit Überstunden oder Ersatz füllen</span><b id="r-gesamt">0 €</b></div>
+        </div>
+        <div class="tasks">
+          <h4>Diese Routine kann ein Roboter übernehmen:</h4>
+          <div class="chips" id="r-tasks"></div>
+          <div class="robos">Passende Modelle: <b id="r-robots"></b> · <a id="r-link" href="#service" style="text-decoration:underline">ansehen</a></div>
+        </div>
+        <a class="btn btn-white" href="#kontakt">Vorführung anfragen <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <p class="disc center" style="margin-left:auto;margin-right:auto">Beispielrechnung ausschließlich auf Basis Ihrer Eingaben. Die Vorgabewerte sind neutrale Beispielwerte, keine Branchendurchschnitte. Der Rechner trifft keine Aussage darüber, wie viel ein Roboter konkret einspart. Das klären wir gemeinsam bei einer Beratung. Es werden keine Daten gespeichert oder gesendet.</p>
+  </div>
+</section>
+
+<section class="overview" id="vorteile">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Drei Vorteile</span>
+      <h2>Weniger schleppen, schieben, laufen.</h2>
+      <p>Drei Bereiche, in denen Roboter Ihr Personal sofort spürbar entlasten.</p>
+    </div>
+    <div class="three">
+      <a class="ben rv" href="#service" style="--acc:var(--red)"><span class="num">01</span><div class="ic" style="background:var(--red)"><svg><use href="#i-serve"/></svg></div><h3>Servicekräfte entlasten</h3><p>Der Roboter trägt Teller, Getränke und Lieferungen. Ihr Team ist beim Gast.</p><span class="more">Mehr erfahren <svg><use href="#i-arrow"/></svg></span></a>
+      <a class="ben rv" data-d="100" href="#reinigung" style="--acc:var(--teal)"><span class="num">02</span><div class="ic" style="background:var(--teal)"><svg><use href="#i-clean"/></svg></div><h3>Reinigungspersonal entlasten</h3><p>Große Böden reinigt der Roboter. Ihr Team kümmert sich um die Details.</p><span class="more">Mehr erfahren <svg><use href="#i-arrow"/></svg></span></a>
+      <a class="ben rv" data-d="200" href="#hauswart" style="--acc:var(--blue)"><span class="num">03</span><div class="ic" style="background:var(--blue)"><svg><use href="#i-tool"/></svg></div><h3>Hauswart unterstützen</h3><p>Schwere Lasten, Botengänge und die Rasenpflege übernimmt der Roboter.</p><span class="more">Mehr erfahren <svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 SERVICE -->
+<section class="benefit" id="service" style="--acc:var(--red)">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <span class="eyebrow">01 · Servicekräfte entlasten</span>
+        <div class="sec-head"><h2>Mehr Zeit für Gäste. Weniger Laufwege.</h2></div>
+        <ul class="points">
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine schweren Tabletts mehr</b>Der Roboter bringt Speisen und Getränke an den Tisch.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine Wege zwischen Küche und Gastraum</b>Ihr Team bleibt dort, wo der Gast ist.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Kein Zimmerservice zu Fuß</b>Lieferungen fahren selbstständig aufs Zimmer.</span></li>
+        </ul>
+      </div>
+      <div class="scene rv" data-d="120"><img src="img/scene-service.webp" alt="PUDU KettyBot Pro Serviceroboter"></div>
+    </div>
+    <div class="robots">
+      <article class="robot rv"><div class="ph"><img src="img/bellabot-pro.webp" alt="PUDU BellaBot Pro"></div><div class="bd"><span class="mk">PUDU</span><h3>BellaBot Pro</h3><p>Serviert Speisen und Getränke vom Pass bis an den Tisch.</p><div class="stats"><div><b>4</b>Tabletts</div><div><b>40 kg</b>Traglast</div><div><b>13 h</b>Akku</div></div><div class="price-box"><div class="price-net"><b>15.500,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">18.600,00 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+      <article class="robot rv" data-d="100"><div class="ph"><img src="img/kettybot.webp" alt="PUDU KettyBot"></div><div class="bd"><span class="mk">PUDU</span><h3>KettyBot</h3><p>Begrüßt Gäste, zeigt Werbung und serviert gleichzeitig.</p><div class="stats"><div><b>18,5″</b>Display</div><div><b>30 kg</b>Traglast</div><div><b>8 h</b>Akku</div></div><div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div></div></article>
+      <article class="robot rv" data-d="200"><div class="ph"><img src="img/flashbot.webp" alt="PUDU FlashBot"></div><div class="bd"><span class="mk">PUDU</span><h3>FlashBot</h3><p>Liefert in abschließbaren Fächern bis aufs Zimmer, auch per Aufzug.</p><div class="stats"><div><b>2–4</b>Fächer</div><div><b>30 kg</b>Traglast</div><div><b>12 h</b>Akku</div></div><div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 02 REINIGUNG -->
+<section class="benefit soft" id="reinigung" style="--acc:var(--teal)">
+  <div class="wrap">
+    <div class="split">
+      <div class="scene rv"><img src="img/scene-clean.webp" alt="PUDU CC1 und CC1 Pro bei der Reinigung"></div>
+      <div class="rv" data-d="120">
+        <span class="eyebrow">02 · Reinigungspersonal entlasten</span>
+        <div class="sec-head"><h2>Saubere Böden. Ohne Schieben.</h2></div>
+        <ul class="points">
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine großen Flächen mehr wischen</b>Kehren, saugen, wischen und schrubben macht der Roboter.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Kein Nachtdienst für die Bodenreinigung</b>Er reinigt auch, wenn das Haus geschlossen ist.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Mehr Zeit für das, was zählt</b>Sanitär, Details und Kontrolle statt Bodenstrecke.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="robots" style="--cols:4">
+      <article class="robot rv"><div class="ph"><img src="img/cc1.webp" alt="PUDU CC1"></div><div class="bd"><span class="mk">PUDU</span><h3>CC1</h3><p>Vier Reinigungsarten in einem Gerät.</p><div class="stats"><div><b>4-in-1</b>Reinigung</div><div><b>800</b>m²/h max.</div><div><b>2.000</b>m² pro Ladung</div></div><div class="price-box"><div class="price-net"><b>18.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">22.680,00 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+      <article class="robot rv" data-d="80"><div class="ph"><img src="img/cc1-pro.webp" alt="PUDU CC1 Pro"></div><div class="bd"><span class="mk">PUDU</span><h3>CC1 Pro</h3><p>Erkennt Flecken per Kamera und reinigt gezielt nach.</p><div class="stats"><div><b>3.000</b>m²/h max.</div><div><b>8.000</b>m²/Einsatz max.</div><div><b>KI</b>Flecken</div></div><div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div></div></article>
+      <article class="robot rv" data-d="160"><div class="ph"><img src="img/phantas.webp" alt="Gausium Phantas"></div><div class="bd"><span class="mk">Gausium</span><h3>Phantas</h3><p>Kompakt für Büros und Flure, auch auf Teppich.</p><div class="stats"><div><b>60 cm</b>schmal</div><div><b>600</b>m²/h max.</div><div><b>0 cm</b>Kantenabstand</div></div><div class="price-box"><div class="price-net"><b>12.999,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">15.598,80 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+      <article class="robot rv" data-d="240"><div class="ph"><img src="img/mt1.webp" alt="PUDU MT1"></div><div class="bd"><span class="mk">PUDU</span><h3>MT1</h3><p>Kehrt große Hallen, auch groben Schmutz.</p><div class="stats"><div><b>35 l</b>Behälter</div><div><b>2.000</b>m²/h</div><div><b>24/7</b>Betrieb</div></div><div class="price-box"><div class="price-net"><b>17.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">21.480,00 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 03 HAUSWART -->
+<section class="benefit dark" id="hauswart" style="--acc:#5bb7c5">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <span class="eyebrow">03 · Hauswart unterstützen</span>
+        <div class="sec-head"><h2>Lasten fahren.<br>Wege sparen.</h2></div>
+        <ul class="points">
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine schweren Lasten mehr ziehen</b>Bis 300 kg fährt der T300 selbstständig ans Ziel.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine Botengänge über Stockwerke</b>Aufzug und Tore steuert der Roboter selbst.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Lager und Hallen bleiben sauber</b>Ohne dass jemand zum Besen greifen muss.</span></li>
+          <li><span class="tick"><svg><use href="#i-check"/></svg></span><span><b>Keine großen Rasenflächen mehr selbst mähen</b>Der GT3 mäht und kehrt gewerbliche Grünflächen selbstständig.</span></li>
+        </ul>
+      </div>
+      <div class="scene rv" data-d="120"><img src="img/scene-hauswart.webp" alt="PUDU T300 im Lager"></div>
+    </div>
+    <div class="robots" style="--cols:4">
+      <article class="robot rv"><div class="ph"><img src="img/t300.webp" alt="PUDU T300"></div><div class="bd"><span class="mk">PUDU</span><h3>T300</h3><p>Transportiert Material und Waren, eine ganze Schicht lang.</p><div class="stats"><div><b>300 kg</b>Traglast</div><div><b>12 h</b>Laufzeit</div><div><b>ISO</b>3691-4</div></div><div class="price-box"><div class="price-net"><b>19.000,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">22.800,00 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+      <article class="robot rv" data-d="80"><div class="ph"><img src="img/mt1.webp" alt="PUDU MT1"></div><div class="bd"><span class="mk">PUDU</span><h3>MT1</h3><p>Hält Lager, Werkstatt und Hallen besenrein.</p><div class="stats"><div><b>35 l</b>Behälter</div><div><b>2.000</b>m²/h</div><div><b>24/7</b>Betrieb</div></div><div class="price-box"><div class="price-net"><b>17.900,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">21.480,00 € inkl. 20 % MwSt (Privatkunden)</div></div></div></article>
+      <article class="robot rv" data-d="160"><div class="ph"><img src="img/flashbot.webp" alt="PUDU FlashBot"></div><div class="bd"><span class="mk">PUDU</span><h3>FlashBot</h3><p>Erledigt Botengänge im Haus, verschlossen und per Aufzug.</p><div class="stats"><div><b>2–4</b>Fächer</div><div><b>30 kg</b>Traglast</div><div><b>Lift</b>selbstständig</div></div><div class="price-box price-anfrage"><div class="price-net">Preis auf Anfrage</div><div class="price-gross">Kauf- oder Mietangebot auf Anfrage</div></div></div></article>
+      <article class="robot rv" data-d="240" id="hauswart-gt3">
+        <div class="ph"><img src="img/gt3.webp" alt="PUDU GT3 Mähroboter"></div>
+        <div class="bd">
+          <span class="mk">PUDU</span>
+          <h3>GT3</h3>
+          <p>Mäht und kehrt gewerbliche Grünflächen in einem Durchgang. Entlastet das Hauswart-Team bei der Rasenpflege.</p>
+          <div class="stats"><div><b>91 cm</b>Schnittbreite</div><div><b>26–114 mm</b>Schnitthöhe</div><div><b>2-in-1</b>mähen und kehren</div></div><div class="price-box"><div class="price-net"><b>27.999,00 €</b> <span>exkl. MwSt</span></div><div class="price-gross">33.598,80 € inkl. 20 % MwSt (Privatkunden)</div></div>
+          <div class="pcard-links">
+            <a class="plink" href="https://www.pudurobotics.com/de/products/pudu-gt3" target="_blank" rel="noopener noreferrer"><svg><use href="#i-ext"/></svg>PUDU-Produktseite</a>
+            <a class="plink" href="pudu.html#gt3">Alle Angaben zum GT3</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WARUM SCHULER -->
+<section class="why" id="warum">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Warum Schuler</span>
+      <h2>Alles aus einer Hand. <br>Aus Tirol.</h2>
+      <p>Über 50 Jahre Beratung, Montage und Service. Jetzt auch für Robotik.</p>
+    </div>
+    <div class="four">
+      <div class="why-card rv"><span class="n">01</span><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>Beratung</h3><p>Wir schauen uns Ihren Betrieb an und empfehlen, was passt.</p></div>
+      <div class="why-card rv" data-d="80"><span class="n">02</span><div class="ic"><svg><use href="#i-pin"/></svg></div><h3>Test vor Ort</h3><p>Sie sehen den Roboter in Ihren eigenen Räumen arbeiten.</p></div>
+      <div class="why-card rv" data-d="160"><span class="n">03</span><div class="ic"><svg><use href="#i-grad"/></svg></div><h3>Einschulung</h3><p>Wir richten alles ein und schulen Ihr Team direkt vor Ort.</p></div>
+      <div class="why-card rv" data-d="240"><span class="n">04</span><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Service</h3><p>Wartung und Hilfe von einem Ansprechpartner in Ihrer Nähe.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- KAUFEN / MIETEN -->
+<section class="buy">
+  <div class="wrap two">
+    <div class="offer rv"><span class="eyebrow" style="--acc:var(--teal)">Kaufen</span><h3>Einmal investieren.</h3><p>Der Roboter gehört Ihnen. Service und Wartung bleiben bei uns.</p><ul><li><svg><use href="#i-check"/></svg>Lieferung, Einrichtung, Einschulung</li><li><svg><use href="#i-check"/></svg>Service aus Tirol</li><li><svg><use href="#i-check"/></svg>Förderungen prüfen wir gern mit Ihnen*</li></ul></div>
+    <div class="offer blue rv" data-d="100"><span class="eyebrow">Mieten</span><h3>Monatlich planbar.</h3><p>Ohne große Anfangsinvestition starten und flexibel bleiben.</p><ul><li><svg><use href="#i-check"/></svg>Monatliche Rate statt Einmalbetrag</li><li><svg><use href="#i-check"/></svg>Service und Betreuung durch Schuler</li><li><svg><use href="#i-check"/></svg>Konditionen auf Anfrage</li></ul></div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Sehen Sie den Roboter in Ihrem Betrieb.</h2>
+        <p>Wir zeigen Ihnen den passenden Roboter direkt bei Ihnen vor Ort. Unverbindlich.</p>
+        <a class="btn btn-white" href="#kontakt">Vorführung anfragen <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cinfo">
+        <dl>
+          <dt>Standort</dt><dd>Schuler GesmbH, Gießenweg 1, 6176 Völs</dd>
+          <dt>Ansprechpartner</dt><dd>Thomas Unger, Leitung Robotik</dd>
+          <dt>Telefon</dt><dd><a href="tel:+4351222550">+43 512 22 550</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:voels@schuler.co.at">voels@schuler.co.at</a></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPRESSUM -->
+<section class="impressum" id="impressum">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Impressum</span>
+      <h2>Angaben zum Unternehmen</h2>
+    </div>
+    <div class="imp-grid">
+      <div class="imp-card">
+        <h3>Unternehmensdaten</h3>
+        <dl>
+          <dt>Firmenname</dt><dd>Schuler GesmbH</dd>
+          <dt>Rechtsform</dt><dd>GesmbH</dd>
+          <dt>Anschrift</dt><dd>Gießenweg 1, A-6176 Völs, Österreich</dd>
+          <dt>Firmensitz</dt><dd>Völs</dd>
+          <dt>Telefon</dt><dd><a href="tel:+4351222550">+43 512 22 550</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:voels@schuler.co.at">voels@schuler.co.at</a></dd>
+          <dt>Firmenbuchnummer</dt><dd>FN 45174h</dd>
+          <dt>Firmenbuchgericht</dt><dd>Landesgericht Innsbruck</dd>
+          <dt>UID-Nummer</dt><dd>ATU 31760207</dd>
+        </dl>
+      </div>
+      <div class="imp-card">
+        <h3>Hinweise zu Haftung &amp; Urheberrecht</h3>
+        <p>Alle Inhalte und Preisangaben auf dieser Website dienen der unverbindlichen Information. Für die Authentizität, Richtigkeit, Vollständigkeit und Aktualität der bereitgestellten Informationen sowie für die Verfügbarkeit der Website wird, soweit rechtlich zulässig, keine Gewähr oder Haftung übernommen.</p>
+        <p>Die Inhalte dieser Website sind urheberrechtlich geschützt. Jede weitergehende Nutzung, insbesondere Vervielfältigung, Speicherung in Datenbanken, gewerbliche Nutzung oder Weitergabe an Dritte ohne Zustimmung, ist untersagt.</p>
+        <p>Alle genannten Roboterpreise sind unverbindliche Kauf-Richtpreise (Stand 20.12.2026) exkl. MwSt.; für Privatkunden ist der Preis zusätzlich inkl. 20 % MwSt. ausgewiesen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DATENSCHUTZ -->
+<section class="datenschutz" id="datenschutz">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Datenschutz</span>
+      <h2>Datenschutzerklärung</h2>
+    </div>
+    <div class="ds-grid">
+      <div class="imp-card">
+        <h3>1. Verantwortlicher</h3>
+        <dl>
+          <dt>Unternehmen</dt><dd>Schuler GesmbH</dd>
+          <dt>Anschrift</dt><dd>Gießenweg 1, A-6176 Völs, Österreich</dd>
+          <dt>Telefon</dt><dd><a href="tel:+4351222550">+43 512 22 550</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:voels@schuler.co.at">voels@schuler.co.at</a></dd>
+          <dt>Firmenbuch</dt><dd>FN 45174h, Landesgericht Innsbruck</dd>
+          <dt>UID-Nummer</dt><dd>ATU 31760207</dd>
+        </dl>
+      </div>
+      <div class="imp-card">
+        <h3>2. Hosting &amp; Server-Logfiles</h3>
+        <p>Diese Website ist eine rein statische Website und wird über GitHub Pages gehostet (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA; Drittlandübermittlung auf Basis des EU-US Data Privacy Framework bzw. von EU-Standardvertragsklauseln).</p>
+        <p>Bei jedem Aufruf werden technisch notwendige Verbindungsdaten (z. B. IP-Adresse, Datum und Uhrzeit des Abrufs, abgerufene Seite und Browsertyp) zur Auslieferung und Sicherheit der Website verarbeitet (Art. 6 Abs. 1 lit. f DSGVO).</p>
+      </div>
+      <div class="imp-card">
+        <h3>3. Cookies, Rechner &amp; Kontaktaufnahme</h3>
+        <p><strong>Keine Cookies, kein Tracking, keine Webanalyse:</strong> Diese Website setzt keine Cookies, nutzt keine Analyse- oder Marketing-Tools und lädt keine externen Webfonts. Die Schriftarten sind lokal eingebunden.</p>
+        <p><strong>Personal-Ausfall-Rechner:</strong> Alle Eingaben im Rechner werden ausschließlich lokal in Ihrem Browser verarbeitet und weder übertragen noch gespeichert.</p>
+        <p><strong>Kontaktaufnahme per E-Mail oder Telefon:</strong> Daten, die Sie bei einer Anfrage per E-Mail oder Telefon übermitteln, werden zur Bearbeitung Ihrer Anfrage und für etwaige Rückfragen verarbeitet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und nicht ohne rechtliche Grundlage an Dritte weitergegeben.</p>
+      </div>
+      <div class="imp-card">
+        <h3>4. Externe Links &amp; Ihre Rechte</h3>
+        <p><strong>Externe Links (PUDU-Produktseiten, YouTube):</strong> Verlinkte Herstellerseiten und YouTube-Videos sind reine Links ohne automatische Einbettung. Erst beim Anklicken verlassen Sie diese Website und es gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+        <p><strong>Ihre Rechte:</strong> Sie haben gemäß DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie ein Beschwerderecht bei der Österreichischen Datenschutzbehörde, Barichgasse 40–42, 1030 Wien (<a href="mailto:dsb@dsb.gv.at">dsb@dsb.gv.at</a>).</p>
+      </div>
+    </div>
+    <p class="ds-stand">Stand: Dezember 2026</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Schuler GesmbH · Völs, Tirol · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span>
+    <span>Technische Werte laut Herstellerangaben, Richtpreise (Kaufpreise) Stand 20.12.2026, ohne Gewähr. *Keine Förderzusage, die Entscheidung liegt bei der Förderstelle.</span>
+    <span>Statistiken: ibw Fachkräfteradar 2026 (ibw-Forschungsbericht Nr. 228); WIFO Fehlzeitenreport 2026. · Produktbilder © PUDU Robotics / Gausium</span>
+  </div>
+</footer>
+</body>
+</html>
